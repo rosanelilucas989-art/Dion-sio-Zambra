@@ -1,0 +1,6 @@
+{
+  "name": "Paper Prime — Moldes de Papercraft 3D",
+  "description": "Más de 3.500 moldes de papercraft 3D listos para imprimir, recortar y armar en casa. Plan Completo por US$ 9,99.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
