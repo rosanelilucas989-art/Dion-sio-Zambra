@@ -1,12 +1,12 @@
 /**
- * CONFIGURACIÓN COMERCIAL DE PAPER PRIME
+ * CONFIGURACIÓN COMERCIAL DE ARTEPAPEL 3D
  *
  * Para conectar tu propio checkout, reemplaza el valor de CHECKOUT_URL
  * por el enlace completo de tu pasarela de pago (por ejemplo: Hotmart,
  * Kiwify, Stripe, PayPal, etc.).
  */
 export const SALES_CONFIG = {
-  brandName: 'Paper Prime',
+  brandName: 'ArtePapel 3D',
   planName: 'PLAN COMPLETO',
   priceFormatted: 'US$ 9,99',
   priceCurrency: 'US$',

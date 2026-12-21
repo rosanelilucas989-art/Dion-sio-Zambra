@@ -17,8 +17,9 @@ export function OfferSection() {
         <h2 className="m-0 font-display font-extrabold uppercase text-[clamp(1.3rem,3.1vw,1.95rem)] leading-[1.24] tracking-[-0.01em] text-center text-balance text-white">
           GARANTIZA TU <span className="text-[#FF7A1A]">PLAN COMPLETO</span>
         </h2>
-        <p className="mt-2.5 mx-auto max-w-[56ch] text-center text-[#A4A8B4] text-[0.95rem]">
-          Accede hoy mismo a la colección completa de más de 3.500 moldes con todos los bonos incluidos y acceso vitalicio.
+        <p className="mt-2.5 mx-auto max-w-[58ch] text-center text-[#A4A8B4] text-[0.95rem]">
+          Accede hoy mismo a más de 3.500 moldes para disfrutar tardes creativas sin pantallas con
+          tus hijos, con todos los bonos incluidos y acceso vitalicio.
         </p>
 
         {/* Single Centered Plan Completo Card — Zero alternative plans, zero strikethrough prices, zero checkout form */}
@@ -38,7 +39,7 @@ export function OfferSection() {
             <div className="mt-4">
               <MediaFrame
                 src={COMPLETE_PLAN_BUNDLE_IMAGE}
-                alt="Todo lo que está incluido en el Plan Completo de Paper Prime"
+                alt="Todo lo que está incluido en el Plan Completo de ArtePapel 3D para padres e hijos"
                 aspectClass="aspect-[4/3]"
                 className="border border-white/10"
               />

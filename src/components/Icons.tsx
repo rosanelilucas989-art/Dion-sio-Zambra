@@ -158,7 +158,7 @@ export function FeatureKindIcon({ kind }: { kind: 'star' | 'check' | 'gift' }) {
   );
 }
 
-export function PaperPrimeCubeLogo() {
+export function BrandCubeLogo() {
   return (
     <svg viewBox="0 0 32 32" className="w-[26px] h-[26px] block" aria-hidden="true">
       <polygon points="16,3 29,10 16,17 3,10" fill="#FFA454" />

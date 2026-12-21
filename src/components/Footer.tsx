@@ -1,4 +1,4 @@
-import { PaperPrimeCubeLogo } from './Icons';
+import { BrandCubeLogo } from './Icons';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -7,14 +7,16 @@ export function Footer() {
     <footer className="bg-[#070709] border-t border-white/[0.08] pt-[34px] pb-[28px] px-4 sm:px-6 text-center">
       <div className="max-w-[760px] mx-auto">
         <div className="flex items-center justify-center gap-2 font-display font-extrabold text-[1.1rem] tracking-[-0.01em]">
-          <PaperPrimeCubeLogo />
+          <BrandCubeLogo />
           <span>
-            <span className="text-white">Paper</span>
-            <span className="text-[#FF7A1A]">Prime</span>
+            <span className="text-white">Arte</span>
+            <span className="text-[#FF7A1A]">Papel 3D</span>
           </span>
         </div>
 
-        <p className="mt-2 mb-0 text-[0.82rem] text-[#9EA2AE]">Más creatividad para tu día.</p>
+        <p className="mt-2 mb-0 text-[0.82rem] text-[#9EA2AE]">
+          Menos pantallas, más creatividad en familia.
+        </p>
 
         <nav aria-label="Enlaces del pie de página" className="mt-[18px] flex justify-center flex-wrap gap-x-[22px] gap-y-2">
           <a
@@ -43,7 +45,7 @@ export function Footer() {
         </p>
 
         <p className="mt-2.5 mb-0 text-[0.72rem] text-[#7D8291]">
-          © {currentYear} Paper Prime. Todos los derechos reservados.
+          © {currentYear} ArtePapel 3D. Todos los derechos reservados.
         </p>
       </div>
     </footer>

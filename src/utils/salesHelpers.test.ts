@@ -47,7 +47,8 @@ test('toggleFaqItem opens and closes items independently', () => {
   assert.equal(closed.has(2), false);
 });
 
-test('commercial rules: single plan, exact US$ 9,99 price, zero Portuguese leaks', () => {
+test('commercial rules: single plan, exact US$ 9,99 price, ArtePapel 3D brand, 15-day warranty, zero Portuguese leaks', () => {
+  assert.equal(SALES_CONFIG.brandName, 'ArtePapel 3D');
   assert.equal(SALES_CONFIG.planName, 'PLAN COMPLETO');
   assert.equal(SALES_CONFIG.priceFormatted, 'US$ 9,99');
   assert.equal(isExternalCheckoutConfigured(SALES_CONFIG.checkoutUrl), false);
@@ -62,7 +63,7 @@ test('commercial rules: single plan, exact US$ 9,99 price, zero Portuguese leaks
   assert.equal(COMPLETE_PLAN_FEATURES.length, 21);
   assert.equal(FAQ_ITEMS.length, 9);
 
-  // Combine all text strings to guarantee zero Portuguese residue or alternative R$ prices
+  // Combine all text strings to guarantee zero Portuguese residue, zero Paper Prime, zero 7-day warranty
   const allCopy = JSON.stringify({
     SALES_CONFIG,
     PRINTER_MODELS,
@@ -75,7 +76,14 @@ test('commercial rules: single plan, exact US$ 9,99 price, zero Portuguese leaks
     FAQ_ITEMS,
   });
 
+  assert.equal(/Garantía de 15 días/.test(allCopy), true);
+  for (const t of TESTIMONIALS) {
+    assert.equal(/Mamá|Papá/.test(t.city), true, `Testimonial ${t.name} must identify as Mamá or Papá`);
+  }
+
   const forbiddenPatterns = [
+    /Paper\s*Prime/i,
+    /7\s*días/i,
     /R\$/i,
     /Acesso Básico/i,
     /Plan Esencial/i,

@@ -57,7 +57,7 @@ export interface FaqItem {
 export const TRUST_BADGES = [
   { id: 'lock' as const, label: 'Pago seguro' },
   { id: 'bolt' as const, label: 'Acceso inmediato' },
-  { id: 'shield' as const, label: 'Garantía de 7 días' },
+  { id: 'shield' as const, label: 'Garantía de 15 días' },
 ];
 
 export const PRINTER_MODELS: PrinterModel[] = [
@@ -69,10 +69,10 @@ export const PRINTER_MODELS: PrinterModel[] = [
 ];
 
 export const BENEFITS: BenefitItem[] = [
-  { id: 'brain', label: 'Relaja la mente' },
-  { id: 'screens', label: 'Menos pantallas' },
-  { id: 'creativity', label: 'Estimula la creatividad' },
-  { id: 'family', label: 'Actividad para toda la familia' },
+  { id: 'brain', label: 'Calma y concentración' },
+  { id: 'screens', label: 'Adiós al exceso de pantallas' },
+  { id: 'creativity', label: 'Despierta su creatividad' },
+  { id: 'family', label: 'Tiempo real entre padres e hijos' },
 ];
 
 export const METHOD_STEPS: MethodStep[] = [
@@ -81,22 +81,24 @@ export const METHOD_STEPS: MethodStep[] = [
     image: '/images/met-01.webp',
     alt: 'Molde impreso con piezas numeradas y tijeras sobre la mesa',
     title: '1. Numeración Lógica',
-    description: 'Piezas numeradas para que identifiques cada parte sin confusión.',
+    description:
+      'Piezas numeradas fáciles de seguir para que tus hijos identifiquen cada parte sin frustración.',
   },
   {
     id: 'step-2',
     image: '/src/assets/images/met_02_es_1797544226152.jpg',
     alt: 'Pestañas de papel numeradas encajando con precisión al aplicar pegamento',
     title: '2. Encaje Predictivo',
-    description: 'Encajes perfectos que muestran exactamente dónde pegar.',
+    description:
+      'Encajes exactos que muestran dónde doblar y pegar, estimulando la coordinación motriz y la paciencia.',
   },
   {
     id: 'step-3',
     image: '/images/met-03.webp',
     alt: 'Esculturas de papercraft 3D finalizadas listas para decorar',
-    title: '3. Molde Finalizado',
+    title: '3. Orgullo en Familia',
     description:
-      'El resultado cobra forma ante tus ojos y se convierte en una verdadera pieza de decoración.',
+      'La figura cobra forma frente a sus ojos y llena de orgullo a tus hijos para exhibirla en su habitación.',
     hasApprovedSeal: true,
   },
 ];
@@ -118,7 +120,7 @@ export const BONUSES: BonusItem[] = [
     tag: 'Bono 1',
     title: 'Garaje Supercars 3D',
     description:
-      'Réplicas a escala de autos clásicos y deportivos. Arma tu propia colección de estantería sin gastar una fortuna en miniaturas metálicas.',
+      'Autos deportivos y clásicos a escala que fascinan a niños y papás. Armen juntos su propia colección para la repisa sin gastar fortunas en juguetes que se olvidan en un día.',
     image: '/images/b-01.webp',
     alt: 'Autos deportivos de papel a escala en estantería',
     badgeText: 'Incluido gratis',
@@ -128,7 +130,7 @@ export const BONUSES: BonusItem[] = [
     tag: 'Bono 2',
     title: 'Pack Héroes',
     description:
-      'Bustos en tamaño real para exhibir en la pared o en tu repisa. La misma estética de una pieza coleccionable de tienda geek usando solo hojas y pegamento.',
+      'Bustos y figuras de héroes para decorar el cuarto de tus hijos. Una tarde épica de armado en equipo que convierte simples hojas y pegamento en su pieza favorita.',
     image: '/images/b-02.webp',
     alt: 'Busto de héroe en papel montado sobre estantería',
     badgeText: 'Incluido gratis',
@@ -138,7 +140,7 @@ export const BONUSES: BonusItem[] = [
     tag: 'Bono 3',
     title: 'Santuario Anime & Manga',
     description:
-      'Deja de gastar fortunas importando figuras de plástico que se rompen en el envío. Arma tus personajes favoritos en estilo lowpoly con presencia de pieza de museo.',
+      'Los personajes que apasionan a niños y preadolescentes en estilo lowpoly. La excusa perfecta para que suelten el celular por iniciativa propia y construyan con sus manos.',
     image: '/images/b-03.webp',
     alt: 'Personaje de anime armado en papel estilo lowpoly',
     badgeText: 'Incluido gratis',
@@ -148,7 +150,7 @@ export const BONUSES: BonusItem[] = [
     tag: 'Bono 4',
     title: 'Zoológico Geométrico',
     description:
-      'Esas esculturas angulares de leones, ciervos y lobos que ves en escaparates de diseño de lujo. Ármalas en la mesa de tu sala con un costo mínimo.',
+      'Leones, ciervos, lobos y animales geométricos impresionantes. Ideales para despertar la curiosidad, trabajar la concentración y compartir tardes creativas en la mesa de casa.',
     image: '/images/b-04.webp',
     alt: 'Esculturas geométricas de ciervo, león y lobo en papel',
     badgeText: 'Incluido gratis',
@@ -159,42 +161,42 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'test-1',
     name: 'Ana Paula',
-    city: 'Ciudad de México – MX',
+    city: 'Mamá de 2 · Ciudad de México – MX',
     avatar: '/images/prova-01.webp',
     quote:
-      '“¡De verdad estoy completamente enamorada! Siempre fui la persona más torpe del mundo para las manualidades, no logro cortar nada derecho, pero este método es facilísimo de seguir. Imprimí en un papel un poco más grueso en la impresora de mi casa y quedó perfecto. Armé a Mickey y Minnie y los puse en mi sala; todo el que llega los elogia y pregunta de dónde son. ¡Es maravilloso y súper relajante!”',
+      '“¡De verdad estoy enamorada de esta actividad! Yo siempre fui pésima para las manualidades y temía no poder ayudar a mis hijos, pero el método numerado es facilísimo. Imprimimos en papel más grueso en casa y armamos a Mickey y Minnie lejos de la tele y del celular. Los pusieron en la sala y cada visita se sorprende al saber que los hicieron ellos mismos. ¡Se volvió nuestro plan favorito de fin de semana!”',
     photo: '/images/dep-01.webp',
-    photoAlt: 'Modelos de Mickey y Minnie armados por Ana Paula',
+    photoAlt: 'Modelos de Mickey y Minnie armados en familia por Ana Paula y sus hijos',
   },
   {
     id: 'test-2',
     name: 'Carlos M.',
-    city: 'Bogotá – CO',
+    city: 'Papá de Leo (9 años) · Bogotá – CO',
     avatar: '/images/prova-02.webp',
     quote:
-      '“¡Qué maravilla! Confieso que compré con dudas pensando que sería un dolor de cabeza armarlo, pero resulta totalmente adictivo. El sistema de números te guía en todo, no tiene pierde. Armé al Joker el fin de semana y el acabado quedó increíble. Mi hermano vino a casa, lo vio y pensó que había pagado una fortuna en una tienda de coleccionistas. ¡Valió cada centavo, lo recomiendo con los ojos cerrados!”',
+      '“Como papá me preocupaba ver a mi hijo pegado al celular todo el fin de semana. Compré con dudas pensando que se iba a aburrir rápido, pero pasó exactamente lo contrario: el sistema por números lo mantuvo concentrado y entusiasmado de principio a fin. Armamos juntos al Joker el sábado y no pidió la tablet ni una sola vez. Ver la cara de orgullo cuando lo terminó valió oro.”',
     photo: '/images/dep-02.webp',
-    photoAlt: 'Modelo armado por Carlos M.',
+    photoAlt: 'Modelo armado en equipo por Carlos M. y su hijo',
   },
   {
     id: 'test-3',
     name: 'Juliana T.',
-    city: 'Buenos Aires – AR',
+    city: 'Mamá de Sofía (7 años) · Buenos Aires – AR',
     avatar: '/images/prova-03.webp',
     quote:
-      '“¡Solo paso para agradecer porque este material fue el mejor hallazgo de mi año! Lo compré para hacerlo con mi hija y ya no podemos parar de armar figuras. Es muy intuitivo, los archivos vienen impecables y todo encaja perfecto. Fue la primera vez que logré alejarla de la tablet toda una tarde riendo y armando juntas. Compren sin miedo, ¡la entrega es instantánea y el contenido es excelente!”',
+      '“¡Solo paso a agradecer porque fue el mejor hallazgo del año para nuestra casa! Lo compré para hacer algo diferente con mi hija y ahora ella misma me pide imprimir un molde nuevo cada tarde. Todo encaja perfecto y sin enredos. Fue la primera vez que logré alejarla de la tablet toda una tarde riendo, recortando y armando juntas. ¡Totalmente recomendado para mamás y papás!”',
     photo: '/images/dep-03.webp',
-    photoAlt: 'Modelo armado por Juliana T. y su hija',
+    photoAlt: 'Modelo armado por Juliana T. junto a su hija Sofía',
   },
 ];
 
-export const COMPLETE_PLAN_BUNDLE_IMAGE = '/src/assets/images/oferta_completa_es_1797544229701.jpg';
+export const COMPLETE_PLAN_BUNDLE_IMAGE = '/src/assets/images/oferta_artepapel_familia_es_1797546690072.jpg';
 
 export const COMPLETE_PLAN_FEATURES: OfferFeature[] = [
   { label: 'Acceso a +3.500 Moldes', kind: 'star' },
   { label: 'Acceso Vitalicio', kind: 'check' },
   { label: 'Acceso inmediato después de la compra', kind: 'check' },
-  { label: 'Garantía de 7 días', kind: 'check' },
+  { label: 'Garantía de 15 días', kind: 'check' },
   { label: 'Personajes', kind: 'check' },
   { label: 'Varios', kind: 'check' },
   { label: 'Moldes Gigantes (3D)', kind: 'check' },
@@ -216,44 +218,44 @@ export const COMPLETE_PLAN_FEATURES: OfferFeature[] = [
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: '¿Es necesario tener talento artístico?',
+    question: '¿Necesitamos tener talento artístico o experiencia?',
     answer:
-      '¡No! Nuestros modelos están diseñados para principiantes. Si puedes usar tijeras y pegamento, podrás armarlos sin problema. Empieza por los modelos más sencillos y ve avanzando a tu ritmo.',
+      '¡Para nada! Nuestros moldes están pensados para familias principiantes. Si pueden usar tijeras y pegamento, podrán armarlos sin problema, empezando por modelos sencillos y subiendo de nivel juntos.',
   },
   {
     question: '¿Cómo recibo los moldes?',
     answer:
-      'Una vez confirmado tu pedido, recibirás un correo electrónico con un enlace exclusivo para ingresar a nuestra área de miembros.',
+      'Una vez confirmado tu pedido, recibirás un correo electrónico con un enlace exclusivo para ingresar al área de miembros y descargar los moldes cuando quieran.',
   },
   {
     question: '¿Puedo descargar todo de una sola vez?',
     answer:
-      'Para proteger la colección contra la piratería y mantener la seguridad del catálogo, el límite de descarga es de 30 archivos por día (el doble del promedio de uso). Tu acceso es vitalicio, lo que te permite descargar toda la colección de forma organizada a tu ritmo.',
+      'Para proteger la colección contra la piratería y mantener la seguridad del catálogo, el límite de descarga es de 30 archivos por día (el doble del promedio de uso). Tu acceso es vitalicio, así que siempre tendrán nuevos proyectos listos para cada semana.',
   },
   {
-    question: '¿Funciona con una impresora común?',
+    question: '¿Funciona con una impresora común de casa?',
     answer:
-      '¡Sí! La mayoría de los modelos se adaptan a hojas A4 estándar. Solo recomendamos utilizar un papel un poco más grueso (120 g) para un mejor acabado, el cual funciona sin problemas en impresoras domésticas.',
+      '¡Sí! La mayoría de los modelos se adaptan a hojas A4 estándar. Solo recomendamos utilizar un papel un poco más grueso (120 g) para mayor firmeza, el cual funciona perfectamente en impresoras domésticas.',
   },
   {
     question: '¿Necesito algún papel especial?',
     answer:
-      'Recomendamos papel con gramaje entre 120 g y 240 g para dar firmeza a las esculturas, aunque también puedes practicar con papel común de oficina.',
+      'Recomendamos papel con gramaje entre 120 g y 240 g para que las figuras queden bien firmes, aunque también pueden practicar primero con hojas comunes de oficina.',
   },
   {
-    question: '¿Pueden hacerlo los niños?',
+    question: '¿Pueden hacerlo los niños solos o acompañados?',
     answer:
-      '¡Por supuesto! Es una actividad fantástica para desarrollar la coordinación motriz y la concentración. En el caso de niños menores de 12 años, recomendamos la supervisión de un adulto para el uso de las tijeras.',
+      '¡Por supuesto! Es una actividad excelente para fortalecer la coordinación motriz, la paciencia y el enfoque lejos de las pantallas. Para niños menores de 12 años recomendamos la compañía de mamá o papá al usar las tijeras, haciendo del armado un gran momento juntos.',
   },
   {
     question: '¿Cuánto tiempo toma armar un modelo?',
     answer:
-      'Depende del modelo elegido. Las piezas para principiantes pueden tomar entre 45 minutos y 2 horas. Los proyectos complejos de fin de semana pueden llevarte una tarde entera. ¡Es el tiempo ideal para desconectarte y relajarte!',
+      'Depende del modelo que elijan. Las piezas para principiantes toman entre 45 minutos y 2 horas; los proyectos más grandes de fin de semana pueden llenar una tarde entera de diversión sin pantallas.',
   },
   {
     question: '¿Los archivos incluyen instrucciones?',
     answer:
-      '¡Sí! La mayoría de los modelos complejos incluyen guías visuales de numeración para facilitar cada doblez y pegado.',
+      '¡Sí! Los modelos cuentan con numeración lógica y la mayoría de los diseños complejos incluyen guías visuales para que padres e hijos sepan exactamente dónde doblar y pegar.',
   },
   {
     question: '¿El pago es seguro?',

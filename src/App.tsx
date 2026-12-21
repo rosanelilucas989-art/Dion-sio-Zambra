@@ -29,7 +29,7 @@ export default function App() {
       {/* ============ BARRA SUPERIOR DE PROMOCIÓN ============ */}
       <div className="bg-[#D94E00] text-white py-3 px-4 text-center">
         <p className="m-0 font-display font-bold text-[14px] sm:text-[15px] leading-[1.35] tracking-[0.005em] text-balance">
-          Promoción especial disponible hoy en esta página:{' '}
+          Promoción especial para familias disponible hoy en esta página:{' '}
           <span className="tabular-nums">{todayFormatted}</span>
         </p>
       </div>
@@ -39,10 +39,10 @@ export default function App() {
         <section className="bg-[linear-gradient(180deg,#1A120C_0%,#100F13_52%,#0A0A0C_100%)] px-4 sm:px-6 pt-[clamp(30px,4.4vw,48px)] pb-[clamp(30px,4.2vw,48px)] text-center">
           <div className="max-w-[1120px] mx-auto">
             <h1 className="m-0 font-display font-extrabold uppercase text-[clamp(1.42rem,3.6vw,2.28rem)] leading-[1.18] tracking-[-0.015em] text-balance text-white">
-              Transforma hojas impresas en{' '}
+              Aleja a tus hijos de las pantallas y crea{' '}
               <span className="text-[#FF7A1A]">
                 esculturas 3D
-                <br className="hidden min-[820px]:inline" /> de colección
+                <br className="hidden min-[820px]:inline" /> en familia
               </span>{' '}
               usando solo tijeras y pegamento
             </h1>
@@ -50,9 +50,9 @@ export default function App() {
             <PrinterScene />
 
             <p className="mt-[clamp(14px,2vw,20px)] mx-auto max-w-[64ch] text-[#B6BAC6] text-[clamp(0.9rem,1.9vw,1.02rem)] leading-[1.6]">
-              “El método japonés de armado guiado por números que cambia el exceso de tiempo frente
-              a las pantallas por un pasatiempo manual envolvente y relajante, incluso si estás
-              empezando desde cero.”
+              “El método japonés de armado guiado por números que reemplaza el exceso de celular y
+              tablet por horas de concentración, creatividad y conexión real entre padres e hijos,
+              incluso si nunca hicieron manualidades.”
             </p>
 
             <div className="mt-[clamp(18px,2.6vw,26px)]">
@@ -75,7 +75,7 @@ export default function App() {
             <h2 className="m-0 font-display font-extrabold uppercase text-[clamp(1.3rem,3.1vw,1.95rem)] leading-[1.24] tracking-[-0.01em] text-center text-balance text-white">
               No es solo un pasatiempo
               <br />
-              <span className="text-[#FF7A1A]">Es más creatividad,</span> menos estrés
+              <span className="text-[#FF7A1A]">Menos pantallas,</span> más conexión en familia
             </h2>
 
             <ul className="list-none mt-[clamp(22px,3vw,32px)] p-0 grid grid-cols-2 sm:grid-cols-4 gap-[18px]">
@@ -101,8 +101,9 @@ export default function App() {
               Conoce el <span className="text-[#FF7A1A]">método japonés</span>
             </h2>
             <p className="mt-2.5 mx-auto max-w-[60ch] text-center text-[#A4A8B4] text-[0.95rem]">
-              Moldes paso a paso que hacen el armado sencillo y divertido, desconectan la mente
-              ansiosa y crean verdaderas obras de arte 3D en casa
+              Moldes paso a paso pensados para que padres e hijos armen juntos sin frustración,
+              dejen atrás el aburrimiento frente a las pantallas y creen figuras 3D inolvidables en
+              casa
             </p>
 
             <div className="mt-[clamp(22px,3vw,32px)] grid grid-cols-1 md:grid-cols-3 gap-[22px]">
@@ -132,11 +133,11 @@ export default function App() {
         <section className="bg-[#111216] border-y border-white/[0.06] px-4 sm:px-6 py-[clamp(40px,5.4vw,62px)]">
           <div className="max-w-[1120px] mx-auto">
             <h2 className="m-0 font-display font-extrabold uppercase text-[clamp(1.3rem,3.1vw,1.95rem)] leading-[1.24] tracking-[-0.01em] text-center text-balance text-white">
-              Mira algunos <span className="text-[#FF7A1A]">ejemplos de los moldes</span>
+              Mira lo que podrán <span className="text-[#FF7A1A]">armar juntos en casa</span>
             </h2>
             <p className="mt-2.5 mx-auto max-w-[60ch] text-center text-[#A4A8B4] text-[0.95rem]">
-              Descubre una pequeña muestra de imágenes reales de los moldes que tendrás disponibles
-              en tu colección
+              Descubre una pequeña muestra real de los personajes y esculturas que tus hijos querrán
+              imprimir, armar y coleccionar
             </p>
 
             <div className="mt-[clamp(22px,3vw,30px)] grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5">
@@ -156,7 +157,7 @@ export default function App() {
                 href="#oferta"
                 className="btn-cta-orange inline-flex items-center justify-center gap-2.5 no-underline text-center font-display font-bold uppercase tracking-[0.015em] rounded-full py-4 px-8 sm:px-[34px] text-[clamp(0.8rem,1.9vw,0.95rem)] max-[480px]:w-full max-[480px]:max-w-[340px] focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-3"
               >
-                <span>Quiero mis moldes ahora</span>
+                <span>Quiero los moldes para mi familia</span>
                 <ArrowRightIcon />
               </a>
             </div>
@@ -170,7 +171,8 @@ export default function App() {
               ¡Bonos exclusivos <span className="text-[#FF7A1A]">gratis hoy!</span>
             </h2>
             <p className="mt-2.5 mx-auto max-w-[60ch] text-center text-[#A4A8B4] text-[0.95rem]">
-              Todos incluidos gratis en el Plan Completo:
+              Todos incluidos gratis en el Plan Completo de ArtePapel 3D para que nunca falten
+              tardes creativas en casa:
             </p>
 
             <div className="mt-[clamp(22px,3vw,32px)] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[18px]">
@@ -204,12 +206,12 @@ export default function App() {
         <section className="bg-[linear-gradient(160deg,#E8590C_0%,#C84600_55%,#963000_100%)] px-4 sm:px-6 py-[clamp(40px,5.4vw,62px)]">
           <div className="max-w-[1120px] mx-auto">
             <h2 className="m-0 font-display font-extrabold uppercase text-[clamp(1.3rem,3.1vw,1.95rem)] leading-[1.24] tracking-[-0.01em] text-center text-balance text-white">
-              Personas reales
+              Padres y madres reales
               <br />
-              Resultados reales
+              Momentos reales en familia
             </h2>
             <p className="mt-2.5 mx-auto max-w-[60ch] text-center text-white/90 text-[0.95rem]">
-              Mira lo que nuestra comunidad ya está creando.
+              Mira lo que mamás y papás de nuestra comunidad ya están creando junto a sus hijos.
             </p>
 
             <div className="mt-[clamp(20px,3vw,28px)] grid grid-cols-1 min-[820px]:grid-cols-3 gap-5 max-[819px]:max-w-[460px] max-[819px]:mx-auto">
@@ -265,19 +267,19 @@ export default function App() {
         {/* ============ OFERTA ÚNICA: PLAN COMPLETO US$ 9,99 ============ */}
         <OfferSection />
 
-        {/* ============ GARANTÍA DE 7 DÍAS ============ */}
+        {/* ============ GARANTÍA DE 15 DÍAS ============ */}
         <section className="bg-[#0A0A0C] px-4 sm:px-6 py-[clamp(30px,4vw,44px)]">
           <div className="max-w-[1120px] mx-auto">
             <div className="bg-[linear-gradient(135deg,#E05200_0%,#A83800_100%)] rounded-[16px] p-[clamp(20px,3.2vw,30px)] flex flex-col md:flex-row items-center gap-[clamp(16px,3vw,28px)] text-white shadow-[0_14px_34px_rgba(224,82,0,0.28)] max-md:text-center">
               <div
                 className="flex-none w-[clamp(88px,12vw,118px)] h-[clamp(88px,12vw,118px)] rounded-full border-[3px] border-white/90 bg-black/20 grid place-items-center text-center leading-[1.05]"
-                aria-label="Garantía de 7 días"
+                aria-label="Garantía de 15 días"
               >
                 <div>
                   <span className="block font-display text-[0.56rem] font-bold tracking-[0.12em] mb-0.5">
                     GARANTÍA
                   </span>
-                  <b className="block font-display text-[1.95rem] font-extrabold tabular-nums">7</b>
+                  <b className="block font-display text-[1.95rem] font-extrabold tabular-nums">15</b>
                   <span className="block font-display text-[0.6rem] font-bold tracking-[0.16em]">
                     DÍAS
                   </span>
@@ -286,16 +288,16 @@ export default function App() {
 
               <div>
                 <h2 className="m-0 mb-[7px] font-display font-extrabold uppercase text-[clamp(1.1rem,2.6vw,1.6rem)] leading-[1.24] text-white md:text-left text-center">
-                  Riesgo cero: pruébalo por 7 días
+                  Riesgo cero: pruébalo en familia por 15 días
                 </h2>
                 <p className="m-0 text-[0.86rem] leading-[1.55] text-white/95 max-w-[62ch]">
-                  Estamos tan seguros de que te encantarán los moldes que te ofrecemos una garantía
-                  incondicional.
+                  Estamos tan seguros de que tú y tus hijos amarán estos moldes que te ofrecemos una
+                  garantía incondicional de 15 días.
                 </p>
                 <p className="mt-2.5 mb-0 text-[0.86rem] leading-[1.55] text-white/95 max-w-[62ch]">
-                  Si los revisas y no te gustan los modelos o simplemente cambias de opinión, te
-                  devolvemos el 100 % de tu dinero. Sin preguntas y sin letra pequeña. Solo basta un
-                  correo electrónico.
+                  Si los revisas en casa y sientes que no son para tu familia o simplemente cambias
+                  de opinión, te devolvemos el 100 % de tu dinero. Sin preguntas y sin letra
+                  pequeña. Solo basta un correo electrónico.
                 </p>
               </div>
             </div>
@@ -309,10 +311,11 @@ export default function App() {
         <section className="bg-[linear-gradient(135deg,#1A0C04_0%,#3D1804_55%,#0C0C0F_100%)] border-t border-[#FF6B00]/30 px-4 sm:px-6 py-[clamp(36px,5vw,54px)] text-center">
           <div className="max-w-[1120px] mx-auto">
             <h2 className="m-0 font-display font-extrabold uppercase text-[clamp(1.3rem,3.1vw,1.95rem)] leading-[1.24] tracking-[-0.01em] text-center text-balance text-white">
-              ¿Listo para crear tu primer modelo?
+              ¿Listo para cambiar las pantallas por tiempo en familia?
             </h2>
-            <p className="mt-2.5 mx-auto max-w-[52ch] text-white/85 text-[0.9rem]">
-              Únete a miles de personas que ya descubrieron el placer del papercraft.
+            <p className="mt-2.5 mx-auto max-w-[54ch] text-white/85 text-[0.9rem]">
+              Únete a miles de padres y madres que ya convirtieron tardes de aburrimiento en
+              momentos creativos inolvidables con sus hijos.
             </p>
 
             <div className="mt-[clamp(18px,2.6vw,26px)]">
